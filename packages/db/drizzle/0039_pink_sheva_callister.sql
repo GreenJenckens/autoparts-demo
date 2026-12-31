@@ -1,0 +1,4 @@
+ALTER TABLE "quote_offers" DROP CONSTRAINT "quote_offers_supplier_id_check";--> statement-breakpoint
+ALTER TABLE "quote_sources" DROP CONSTRAINT "quote_sources_supplier_id_check";--> statement-breakpoint
+ALTER TABLE "quote_offers" ADD CONSTRAINT "quote_offers_supplier_id_check" CHECK ("quote_offers"."supplier_id" in ('rossko', 'voskhod', 'unicon', 'forum', 'atrust', 'tiss', 'megaros', 'armtek', 'partkom', 'partkom_alt'));--> statement-breakpoint
+ALTER TABLE "quote_sources" ADD CONSTRAINT "quote_sources_supplier_id_check" CHECK ("quote_sources"."supplier_id" in ('rossko', 'voskhod', 'unicon', 'forum', 'atrust', 'tiss', 'megaros', 'armtek', 'partkom', 'partkom_alt'));

@@ -1,0 +1,15 @@
+# Local demo only; no production volumes or network endpoints.
+services:
+  postgres:
+    image: postgres:17
+    restart: "no"
+    environment:
+      POSTGRES_USER: demo_user
+      POSTGRES_PASSWORD: ${AUTOPARTS_DB_PASSWORD:?Set AUTOPARTS_DB_PASSWORD in your local .env}
+      POSTGRES_DB: autoparts_demo
+    ports:
+      - "127.0.0.1:${AUTOPARTS_DEMO_DB_PORT:-55492}:5432"
+    volumes:
+      - demo-db:/var/lib/postgresql/data
+volumes:
+  demo-db:

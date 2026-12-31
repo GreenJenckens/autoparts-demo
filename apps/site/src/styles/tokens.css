@@ -1,0 +1,198 @@
+/*
+ * «Сигнальный лист» v2 для публичного сайта AutoParts Demo.
+ * Значения синхронизированы с packages/ui/src/styles.css (v1.2), но сайт
+ * остаётся самостоятельным приложением и не импортирует CRM/UI-пакет.
+ * Тема — только системная (prefers-color-scheme), без JS-переключателя.
+ */
+
+@font-face {
+  font-family: 'Unbounded';
+  src: url('/fonts/Unbounded-Variable.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  src: url('./fonts/Unbounded-ui.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+0401, U+0410-044F, U+0451, U+2000-206F, U+20AC, U+20BD, U+2116, U+2122, U+2190-2199, U+2212;
+}
+
+@font-face {
+  font-family: 'Onest';
+  src: url('/fonts/Onest-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Onest';
+  src: url('./fonts/Onest-ui.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+0401, U+0410-044F, U+0451, U+2000-206F, U+20AC, U+20BD, U+2116, U+2122, U+2190-2199, U+2212;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/JetBrainsMono-Variable.woff2') format('woff2');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('./fonts/JetBrainsMono-ui.woff2') format('woff2');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+0401, U+0410-044F, U+0451, U+2000-206F, U+20AC, U+20BD, U+2116, U+2122, U+2190-2199, U+2212;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Бумага и графит — светлая тема */
+  --site-bg: #eef0e8;
+  --site-surface: #fbfbf6;
+  --site-surface-2: #f4f5ef;
+  --site-surface-3: #e7eae1;
+  --site-text: #101a19;
+  --site-ink-soft: #253330;
+  --site-muted: #56635f;
+  --site-muted-2: #7f8c85;
+
+  /* Сигнал, сталь и ссылки */
+  --site-accent: #b6370c;
+  --site-accent-fill: #f25b24;
+  --site-on-accent: #101a19;
+  --site-accent-hover: #e8501a;
+  --site-accent-active: #d94617;
+  --site-accent-soft: #ffe7dc;
+  --site-accent-text: #b6370c;
+  --site-signal-on-dark: #ff8a57;
+  --site-accent-2: #245b72;
+  --site-link: #245b72;
+  --site-link-hover: #1b475a;
+
+  /* Линии, фокус, статусы */
+  --site-border: #c9d0c6;
+  --site-border-strong: #7f8c85;
+  --site-focus: #b6370c;
+  --site-focus-on-dark: #ff8a57;
+  --site-success: #0e6b4a;
+  --site-success-soft: #dff0e7;
+  --site-success-line: #b4d7c6;
+  --site-warning: #8f5700;
+  --site-warning-soft: #f7ebd3;
+  --site-warning-line: #dfc797;
+  --site-danger: #a32817;
+  --site-danger-soft: #f7e2dd;
+  --site-danger-line: #e2b6ac;
+  --site-info: #1f5268;
+  --site-info-soft: #e2edf1;
+  --site-info-line: #b7cfd9;
+
+  /* Тёмное «табло»: мачта, футер, hero и панель входа тёмные в обеих темах */
+  --site-board-bg: #101a19;
+  --site-board-bg-deep: #08100f;
+  --site-board-fg: #f0f3e6;
+  --site-board-muted: #a7b3ab;
+  --site-board-line: rgb(240 243 230 / 0.16);
+  --site-board-line-strong: rgb(240 243 230 / 0.34);
+  --site-grid-line: rgb(240 243 230 / 0.06);
+  --site-live-on-dark: #63d6a0;
+  --site-warning-on-dark: #f0bf66;
+  --site-danger-on-dark: #ff8b78;
+
+  /* Поля внутри тёмной мачты */
+  --site-masthead-field-bg: #fbfbf6;
+  --site-masthead-field-fg: #101a19;
+  --site-masthead-field-muted: #56635f;
+  --site-masthead-field-border: #7f8c85;
+
+  /* Тени — минимальные, для листов и всплывающих подсказок */
+  --site-shadow: 0 1px 2px rgb(16 26 25 / 0.06), 0 12px 32px -20px rgb(16 26 25 / 0.28);
+  --site-shadow-lg: 0 2px 6px rgb(16 26 25 / 0.08), 0 24px 56px -28px rgb(16 26 25 / 0.38);
+
+  /* Форма: почти прямые углы вместо старых крупных радиусов */
+  --site-radius-sm: 2px;
+  --site-radius: 4px;
+  --site-radius-lg: 6px;
+  --site-radius-pill: 999px;
+
+  --site-font-display: 'Unbounded', 'Onest', 'Segoe UI', sans-serif;
+  --site-font: 'Onest', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --site-font-mono: 'JetBrains Mono', 'Cascadia Mono', ui-monospace, 'Segoe UI Mono', monospace;
+
+  --site-container: 1240px;
+  --site-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --site-speed: 150ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --site-bg: #0c1413;
+    --site-surface: #14201e;
+    --site-surface-2: #1b2926;
+    --site-surface-3: #24332f;
+    --site-text: #f0f3e6;
+    --site-ink-soft: #d4dbcb;
+    --site-muted: #a7b3ab;
+    --site-muted-2: #667a72;
+
+    --site-accent: #ff8a57;
+    --site-accent-fill: #ff7b45;
+    --site-on-accent: #0c1413;
+    --site-accent-hover: #ff8a57;
+    --site-accent-active: #f25b24;
+    --site-accent-soft: #3a2319;
+    --site-accent-text: #ff8a57;
+    --site-signal-on-dark: #ff8a57;
+    --site-accent-2: #9bc2d2;
+    --site-link: #9bc2d2;
+    --site-link-hover: #c3deea;
+
+    --site-border: #2a3a36;
+    --site-border-strong: #667a72;
+    --site-focus: #ff8a57;
+    --site-focus-on-dark: #ff8a57;
+    --site-success: #63d6a0;
+    --site-success-soft: #143327;
+    --site-success-line: #275742;
+    --site-warning: #f0bf66;
+    --site-warning-soft: #332b18;
+    --site-warning-line: #5b4a28;
+    --site-danger: #ff8b78;
+    --site-danger-soft: #3a211d;
+    --site-danger-line: #6d3a32;
+    --site-info: #9bc2d2;
+    --site-info-soft: #18313a;
+    --site-info-line: #2c4d5a;
+
+    --site-board-bg: #08100f;
+    --site-board-bg-deep: #050b0a;
+    --site-board-fg: #f0f3e6;
+    --site-board-muted: #a7b3ab;
+    --site-board-line: rgb(240 243 230 / 0.16);
+    --site-board-line-strong: rgb(240 243 230 / 0.34);
+    --site-grid-line: rgb(240 243 230 / 0.06);
+
+    --site-masthead-field-bg: #14201e;
+    --site-masthead-field-fg: #f0f3e6;
+    --site-masthead-field-muted: #a7b3ab;
+    --site-masthead-field-border: #667a72;
+
+    --site-shadow: 0 1px 2px rgb(0 0 0 / 0.42), 0 14px 36px -20px rgb(0 0 0 / 0.7);
+    --site-shadow-lg: 0 2px 8px rgb(0 0 0 / 0.5), 0 28px 64px -28px rgb(0 0 0 / 0.8);
+  }
+}

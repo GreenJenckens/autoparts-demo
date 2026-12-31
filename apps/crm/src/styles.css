@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import '@autopartsdemo/ui/styles.css';
+
+/*
+ * CRM использует семантические токены «Сигнального листа» v1.2 из packages/ui.
+ * @source подключает классы компонентов дизайн-системы к сканированию Tailwind.
+ */
+@source '../../../packages/ui/src';
+
+/* Мелкая полировка приложения поверх дизайн-системы. */
+@layer base {
+  body {
+    overscroll-behavior-y: none;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+
+  /* Ширина контента и длинные суммы не должны ломать оболочку. */
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}

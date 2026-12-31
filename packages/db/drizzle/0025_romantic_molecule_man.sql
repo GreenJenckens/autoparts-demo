@@ -1,0 +1,3 @@
+ALTER TABLE "avito_feed_tokens" ADD COLUMN "token_ciphertext" text;--> statement-breakpoint
+ALTER TABLE "avito_feed_tokens" ADD COLUMN "permanent" boolean DEFAULT false NOT NULL;--> statement-breakpoint
+ALTER TABLE "avito_feed_tokens" ADD CONSTRAINT "avito_feed_tokens_token_ciphertext_check" CHECK ("avito_feed_tokens"."token_ciphertext" is null or length("avito_feed_tokens"."token_ciphertext") between 1 and 4096);

@@ -1,0 +1,166 @@
+/*
+ * Юридические документы: длинный читаемый лист А4-ритма на бумаге.
+ * Разметка h2 → ul/p не меняется, чтобы сохранить контракт legal.test.
+ */
+
+.legal {
+  max-width: 860px;
+  margin: 24px auto 0;
+  padding: clamp(24px, 4vw, 48px);
+  border: 1px solid var(--site-border);
+  border-top: 3px solid var(--site-accent-fill);
+  border-radius: var(--site-radius);
+  background: var(--site-surface);
+  box-shadow: var(--site-shadow);
+}
+
+.legal > .eyebrow {
+  color: var(--site-muted);
+}
+
+.legal__title {
+  margin: 14px 0 0;
+  color: var(--site-text);
+  font-family: var(--site-font-display);
+  font-size: clamp(28px, 3.6vw, 44px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.legal__meta {
+  margin-top: 10px;
+  color: var(--site-muted);
+  font-family: var(--site-font-mono);
+  font-size: 10.5px;
+  line-height: 1.6;
+}
+
+.legal h2 {
+  margin: 34px 0 0;
+  color: var(--site-text);
+  font-family: var(--site-font-display);
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+.legal p,
+.legal li {
+  color: var(--site-ink-soft);
+  font-size: 15px;
+  line-height: 1.72;
+}
+
+.legal p {
+  margin: 12px 0 0;
+}
+
+.legal ul {
+  margin: 10px 0 0;
+  padding-left: 22px;
+  list-style: disc;
+}
+
+.legal li {
+  margin: 5px 0 0;
+  padding-left: 2px;
+}
+
+.legal li::marker {
+  color: var(--site-accent-fill);
+}
+
+.legal a {
+  color: var(--site-link);
+  font-weight: 550;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.legal a:hover {
+  color: var(--site-link-hover);
+}
+
+.legal__requisites {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 24px 0 0;
+  overflow: hidden;
+  border: 1px solid var(--site-border);
+  border-radius: var(--site-radius-sm);
+  background: var(--site-surface-2);
+}
+
+.legal__requisites > div {
+  min-width: 0;
+  padding: 13px 16px;
+  border-top: 1px solid var(--site-border);
+}
+
+.legal__requisites > div:nth-child(-n + 2) {
+  border-top: 0;
+}
+
+.legal__requisites > div:nth-child(odd) {
+  border-right: 1px solid var(--site-border);
+}
+
+.legal__requisites dt {
+  color: var(--site-muted);
+  font-family: var(--site-font-mono);
+  font-size: 10px;
+  font-weight: 550;
+  line-height: 1.6;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+.legal__requisites dd {
+  margin: 5px 0 0;
+  color: var(--site-text);
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.legal__requisites a {
+  color: var(--site-link);
+  font-weight: 550;
+  text-decoration-color: var(--site-border-strong);
+}
+
+@media (max-width: 620px) {
+  .legal {
+    margin-top: 4px;
+    padding: 22px 18px;
+  }
+
+  .legal h2 {
+    margin-top: 28px;
+  }
+
+  .legal p,
+  .legal li {
+    font-size: 14.5px;
+    line-height: 1.68;
+  }
+
+  .legal__requisites {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .legal__requisites > div,
+  .legal__requisites > div:nth-child(odd) {
+    border-top: 1px solid var(--site-border);
+    border-right: 0;
+  }
+
+  .legal__requisites > div:first-child {
+    border-top: 0;
+  }
+}

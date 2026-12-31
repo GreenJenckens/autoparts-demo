@@ -1,0 +1,17 @@
+.site-inbox { color:var(--pulse-text); max-width:76rem; margin-inline:auto }
+.site-inbox__head { display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:24px }
+.site-inbox__head h1 { font-family:var(--pulse-font-display); font-size:clamp(1.8rem,4vw,3.3rem); line-height:1.1; margin:8px 0; font-weight:700 }
+.site-inbox__head p { color:var(--pulse-muted); max-width:65ch }
+.site-inbox__head a { display:inline-flex; align-items:center; min-height:44px; text-decoration:underline; color:var(--pulse-link) }
+.site-inbox details { background:var(--pulse-surface); border-block-end:1px solid var(--pulse-border); }
+.site-inbox summary { display:list-item; cursor:pointer; padding:12px 16px; min-height:48px; line-height:1.5; overflow-wrap:anywhere; }
+.site-inbox summary b { float:right; font-variant-numeric:tabular-nums }
+.site-inbox__status { margin-inline-start:8px; font-size:0.875rem; color:var(--pulse-muted) }
+.site-inbox__detail { padding:6px 16px 18px; overflow-wrap:anywhere }
+.site-inbox__detail p,.site-inbox__detail ul { margin-block:6px }
+.site-inbox__detail li { margin-inline-start:1rem; list-style:disc }
+.site-inbox nav button { min-height:44px; padding-inline:12px; text-decoration:underline }
+@media(max-width:640px) {
+  .site-inbox__head { gap:8px; margin-bottom:12px }
+  .site-inbox summary { padding:10px; }
+}

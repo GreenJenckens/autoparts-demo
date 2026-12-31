@@ -1,0 +1,427 @@
+/*
+ * «Сигнальный лист» v1.2 — семантические токены AutoPartsDemo CRM Next (CRM).
+ * Визуальная основа v1.2: минеральная бумага, графит, сигнальный оранжевый,
+ * сталь; тёмная тема «Ночь цеха». Значения соотносятся с crm-v2/css/tokens.css.
+ * Потребитель CRM: apps/crm (Tailwind 4 + @theme inline); apps/site использует
+ * собственную зеркальную палитру и здесь не затрагивается.
+ *
+ * Правило: компоненты используют Tailwind-классы (bg-surface, text-text,
+ * text-accent-fill-fg, rounded-lg, shadow-soft), а не «сырые» hex.
+ * Первичная кнопка — оранжевая заливка с тёмным текстом (--pulse-accent-fill-fg).
+ */
+
+/* ── Локальные шрифты v1.2 (без внешних CDN; файлы лежат в apps/crm/public/fonts) ─ */
+@font-face {
+  font-family: 'Unbounded';
+  src: url('/fonts/Unbounded-Variable.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  src: url('./fonts/Unbounded-ui.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+0401, U+0410-044F, U+0451, U+2000-206F, U+20AC, U+20BD, U+2116, U+2122, U+2190-2199, U+2212;
+}
+
+@font-face {
+  font-family: 'Onest';
+  src: url('/fonts/Onest-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Onest';
+  src: url('./fonts/Onest-ui.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+0401, U+0410-044F, U+0451, U+2000-206F, U+20AC, U+20BD, U+2116, U+2122, U+2190-2199, U+2212;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/JetBrainsMono-Variable.woff2') format('woff2');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('./fonts/JetBrainsMono-ui.woff2') format('woff2');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00D7, U+0401, U+0410-044F, U+0451, U+2000-206F, U+20AC, U+20BD, U+2116, U+2122, U+2190-2199, U+2212;
+}
+
+/* ── Светлая тема: минеральная бумага и графит ───────────────────────────── */
+:root {
+  color-scheme: light;
+
+  --pulse-bg: #eef0e8;
+  --pulse-surface: #fbfbf6;
+  --pulse-surface-2: #f4f5ef;
+  --pulse-surface-3: #e7eae1;
+  --pulse-text: #101a19;
+  --pulse-muted: #56635f;
+  --pulse-accent: #b6370c;
+  --pulse-accent-fill: #f25b24;
+  --pulse-accent-fill-fg: #101a19;
+  --pulse-accent-fill-hover: #e8501a;
+  --pulse-accent-fill-active: #e8501a;
+  --pulse-accent-2: #245b72;
+  --pulse-accent-soft: #ffe7dc;
+  --pulse-link: #245b72;
+  --pulse-link-hover: #1b475a;
+  --pulse-border: #c9d0c6;
+  --pulse-border-strong: #7f8c85;
+  --pulse-danger: #a32817;
+  --pulse-danger-fill: #a32817;
+  --pulse-danger-soft: #f7e2dd;
+  --pulse-success: #0e6b4a;
+  --pulse-success-soft: #dff0e7;
+  --pulse-warning: #8f5700;
+  --pulse-warning-soft: #f7ebd3;
+  --pulse-info: #1f5268;
+  --pulse-info-soft: #e2edf1;
+  --pulse-focus: #b6370c;
+  --pulse-overlay: rgb(16 26 25 / 0.55);
+  --pulse-gradient-brand: linear-gradient(135deg, #245b72 0%, #f25b24 100%);
+  --pulse-gradient-soft: linear-gradient(150deg, #fbfbf6 0%, #f4f5ef 45%, #eef0e8 100%);
+
+  --pulse-shadow-soft: 0 1px 2px rgb(16 26 25 / 0.06), 0 12px 32px -20px rgb(16 26 25 / 0.28);
+  --pulse-shadow-pop: 0 2px 6px rgb(16 26 25 / 0.08), 0 24px 56px -28px rgb(16 26 25 / 0.38);
+  --pulse-shadow-inset: inset 0 1px 2px rgb(16 26 25 / 0.06);
+
+  --pulse-radius-sm: 8px;
+  --pulse-radius-md: 12px;
+  --pulse-radius-lg: 16px;
+  --pulse-radius-xl: 22px;
+  --pulse-radius-2xl: 28px;
+  --pulse-radius-pill: 999px;
+
+  --pulse-space-1: 4px;
+  --pulse-space-2: 8px;
+  --pulse-space-3: 12px;
+  --pulse-space-4: 16px;
+  --pulse-space-5: 20px;
+  --pulse-space-6: 24px;
+  --pulse-space-8: 32px;
+  --pulse-space-10: 40px;
+  --pulse-space-12: 48px;
+  --pulse-space-16: 64px;
+
+  --pulse-text-2xs: 11px;
+  --pulse-text-xs: 12px;
+  --pulse-text-sm: 13px;
+  --pulse-text-base: 15px;
+  --pulse-text-lg: 17px;
+  --pulse-text-xl: 20px;
+  --pulse-text-2xl: 24px;
+  --pulse-text-3xl: 30px;
+  --pulse-text-4xl: 38px;
+
+  --pulse-font-display: 'Unbounded', 'Onest', 'Segoe UI', sans-serif;
+  --pulse-font-sans: 'Onest', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --pulse-font-mono: 'JetBrains Mono', 'Cascadia Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+}
+
+/* ── Тёмная тема «Ночь цеха» ──────────────────────────────────────────────── */
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --pulse-bg: #0c1413;
+  --pulse-surface: #14201e;
+  --pulse-surface-2: #1b2926;
+  --pulse-surface-3: #24332f;
+  --pulse-text: #f0f3e6;
+  --pulse-muted: #a7b3ab;
+  --pulse-accent: #ff8a57;
+  --pulse-accent-fill: #ff7b45;
+  --pulse-accent-fill-fg: #0c1413;
+  --pulse-accent-fill-hover: #ff8a57;
+  --pulse-accent-fill-active: #f25b24;
+  --pulse-accent-2: #9bc2d2;
+  --pulse-accent-soft: #3a2319;
+  --pulse-link: #9bc2d2;
+  --pulse-link-hover: #c3deea;
+  --pulse-border: #2a3a36;
+  --pulse-border-strong: #667a72;
+  --pulse-danger: #ff8b78;
+  --pulse-danger-fill: #bb2d1a;
+  --pulse-danger-soft: #3a211d;
+  --pulse-success: #63d6a0;
+  --pulse-success-soft: #143327;
+  --pulse-warning: #f0bf66;
+  --pulse-warning-soft: #332b18;
+  --pulse-info: #9bc2d2;
+  --pulse-info-soft: #18313a;
+  --pulse-focus: #ff8a57;
+  --pulse-overlay: rgb(8 16 15 / 0.72);
+  --pulse-gradient-brand: linear-gradient(135deg, #4e7a8e 0%, #ff8a57 100%);
+  --pulse-gradient-soft: linear-gradient(150deg, #08100f 0%, #0c1413 45%, #14201e 100%);
+
+  --pulse-shadow-soft: 0 1px 2px rgb(8 16 15 / 0.5), 0 14px 36px -20px rgb(8 16 15 / 0.75);
+  --pulse-shadow-pop: 0 2px 8px rgb(8 16 15 / 0.55), 0 28px 64px -28px rgb(8 16 15 / 0.85);
+  --pulse-shadow-inset: inset 0 1px 2px rgb(8 16 15 / 0.35);
+}
+
+/* ── Tailwind 4: токены → утилиты и компонентные классы ─────────────────── */
+@theme inline {
+  --font-display: var(--pulse-font-display);
+  --font-sans: var(--pulse-font-sans);
+  --font-mono: var(--pulse-font-mono);
+
+  --color-bg: var(--pulse-bg);
+  --color-surface: var(--pulse-surface);
+  --color-surface-2: var(--pulse-surface-2);
+  --color-surface-3: var(--pulse-surface-3);
+  --color-text: var(--pulse-text);
+  --color-muted: var(--pulse-muted);
+  --color-accent: var(--pulse-accent);
+  --color-accent-fill: var(--pulse-accent-fill);
+  --color-accent-fill-fg: var(--pulse-accent-fill-fg);
+  --color-accent-fill-hover: var(--pulse-accent-fill-hover);
+  --color-accent-fill-active: var(--pulse-accent-fill-active);
+  --color-accent-2: var(--pulse-accent-2);
+  --color-accent-soft: var(--pulse-accent-soft);
+  --color-link: var(--pulse-link);
+  --color-link-hover: var(--pulse-link-hover);
+  --color-border: var(--pulse-border);
+  --color-border-strong: var(--pulse-border-strong);
+  --color-danger: var(--pulse-danger);
+  --color-danger-fill: var(--pulse-danger-fill);
+  --color-danger-soft: var(--pulse-danger-soft);
+  --color-success: var(--pulse-success);
+  --color-success-soft: var(--pulse-success-soft);
+  --color-warning: var(--pulse-warning);
+  --color-warning-soft: var(--pulse-warning-soft);
+  --color-info: var(--pulse-info);
+  --color-info-soft: var(--pulse-info-soft);
+  --color-focus: var(--pulse-focus);
+  --color-overlay: var(--pulse-overlay);
+
+  --radius-sm: var(--pulse-radius-sm);
+  --radius-md: var(--pulse-radius-md);
+  --radius-lg: var(--pulse-radius-lg);
+  --radius-xl: var(--pulse-radius-xl);
+  --radius-2xl: var(--pulse-radius-2xl);
+  --radius-pill: var(--pulse-radius-pill);
+
+  --shadow-soft: var(--pulse-shadow-soft);
+  --shadow-pop: var(--pulse-shadow-pop);
+  --shadow-inset: var(--pulse-shadow-inset);
+}
+
+/* ── База ───────────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    font-family: var(--pulse-font-sans);
+    text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--pulse-bg);
+    color: var(--pulse-text);
+    font-size: var(--pulse-text-base);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--pulse-accent-soft);
+    color: var(--pulse-text);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  [role='button'] {
+    touch-action: manipulation;
+  }
+
+  input,
+  textarea,
+  select {
+    caret-color: var(--pulse-accent);
+  }
+
+  * {
+    scrollbar-color: var(--pulse-border-strong) transparent;
+    scrollbar-width: thin;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--pulse-focus);
+    outline-offset: 0;
+  }
+
+  /* Ссылки — сталь; сигнальный оранжевый остаётся для акцентов и действий. */
+  a {
+    color: var(--pulse-link);
+    text-underline-offset: 3px;
+  }
+
+  /* Длинные русские значения (названия, email, артикулы) не должны ломать вёрстку. */
+  p,
+  li,
+  dd,
+  dt,
+  td,
+  th,
+  h1,
+  h2,
+  h3,
+  h4 {
+    overflow-wrap: break-word;
+  }
+
+  /* Уважение к reduced motion: анимации отключаются, интерфейс остаётся понятным. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* Пользователю нужен максимальный контраст — усиливаем рамки. */
+  @media (prefers-contrast: more) {
+    :root {
+      --pulse-border: #9aa69f;
+      --pulse-border-strong: #56635f;
+    }
+
+    [data-theme='dark'] {
+      --pulse-border: #3e504a;
+      --pulse-border-strong: #8fa49c;
+    }
+  }
+}
+
+/* ── Служебные анимации ─────────────────────────────────────────────────── */
+@keyframes pulse-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer utilities {
+  .pulse-spinner {
+    animation: pulse-spin 0.75s linear infinite;
+  }
+
+  .pulse-fade-up {
+    animation: pulse-fade-up 0.22s ease-out both;
+  }
+
+  .pulse-gradient-text {
+    background: var(--pulse-gradient-brand);
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Скрытая, но доступная подпись для скринридеров. */
+  .pulse-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  /* Логотип v1.2: цветной на светлой теме, инверсный — на тёмной. */
+  .pulse-logo-light {
+    display: block;
+  }
+
+  .pulse-logo-dark {
+    display: none;
+  }
+
+  [data-theme='dark'] .pulse-logo-light {
+    display: none;
+  }
+
+  [data-theme='dark'] .pulse-logo-dark {
+    display: block;
+  }
+}
+
+/* ── Фокус v2: по рамке, без отслоённой обводки ─────────────────────────────
+ * Владелец попросил убрать внешнее кольцо с зазором. Для полей фокус — только
+ * собственная рамка (border-color + inset 1px). Для кнопок, ссылок, вкладок,
+ * summary и остальных контролов — контур вплотную к границе (outline-offset: 0).
+ * Блок намеренно вне @layer: он перекрывает утилиты Tailwind
+ * focus-visible:ring-* / ring-offset-* в компонентах и маршрутах без правок TSX.
+ * Цвета — токены --pulse-focus (светлая #b6370c, тёмная #ff8a57).
+ */
+:focus-visible {
+  outline: 2px solid var(--pulse-focus);
+  outline-offset: 0;
+  /* Гасим ring-утилиты Tailwind v4 (их тень и «зазор» ring-offset). */
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-ring-offset-shadow: 0 0 #0000;
+}
+
+/* Поля ввода: клик мышью и клавиатура одинаково показывают фокус на рамке. */
+input:not([type='checkbox']):not([type='radio']):not([type='range']):not([type='color']):not([type='file']):not([type='button']):not([type='submit']):not([type='reset']):not([type='hidden']):not([type='image']):focus,
+textarea:focus,
+select:focus,
+[contenteditable='true']:focus,
+[contenteditable='']:focus,
+[contenteditable='plaintext-only']:focus {
+  outline: none;
+  outline-offset: 0;
+  border-color: var(--pulse-focus);
+  box-shadow: inset 0 0 0 1px var(--pulse-focus);
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-ring-offset-shadow: 0 0 #0000;
+}
+
+/* Совместимость с параллельными слоями v2 (auth-v2.css, shell-v2.css):
+ * их селекторы специфичнее глобального :focus-visible и ещё задают
+ * outline-offset: 2px. Гасим только внешний зазор; inset-варианты
+ * (.ps-menu__item, .ps-dock__item, .ps-icon-btn) не трогаем. */
+:root .ps-btn:focus-visible,
+:root .ps-skip-link:focus,
+:root .auth-v2 .auth-v2__submit:focus-visible,
+:root .auth-v2 .auth-v2__secondary:focus-visible,
+:root .auth-v2 a.auth-v2__link:focus-visible,
+:root .auth-v2 .auth-v2__link-btn:focus-visible {
+  outline-offset: 0;
+}

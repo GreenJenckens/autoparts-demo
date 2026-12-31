@@ -1,0 +1,567 @@
+[
+  {
+    "code": "00",
+    "name": "Демонстрационная форма 01",
+    "base": "Заказ, Склад, Оплата/возврат",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "01",
+    "name": "Демонстрационная форма 02",
+    "base": "Заказ, Склад, Оплата/возврат",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "02",
+    "name": "Демонстрационная форма 03",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx",
+      "xlsx"
+    ],
+    "status": "implemented"
+  },
+  {
+    "code": "03",
+    "name": "Демонстрационная форма 04",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "04",
+    "name": "Демонстрационная форма 05",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "05",
+    "name": "Демонстрационная форма 06",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx",
+      "xlsx"
+    ],
+    "status": "implemented"
+  },
+  {
+    "code": "06",
+    "name": "Демонстрационная форма 07",
+    "base": "Склад: выдача",
+    "formats": [
+      "pdf",
+      "docx",
+      "xlsx"
+    ],
+    "status": "implemented"
+  },
+  {
+    "code": "07",
+    "name": "Демонстрационная форма 08",
+    "base": "Склад: выдача",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "implemented"
+  },
+  {
+    "code": "08",
+    "name": "Демонстрационная форма 09",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "09",
+    "name": "Демонстрационная форма 10",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "10",
+    "name": "Демонстрационная форма 11",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx",
+      "xlsx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "11",
+    "name": "Демонстрационная форма 12",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "12",
+    "name": "Демонстрационная форма 13",
+    "base": "Возврат покупателя",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "13",
+    "name": "Демонстрационная форма 14",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "14",
+    "name": "Демонстрационная форма 15",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "15",
+    "name": "Демонстрационная форма 16",
+    "base": "Возврат денег",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "implemented"
+  },
+  {
+    "code": "16",
+    "name": "Демонстрационная форма 17",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "17",
+    "name": "Демонстрационная форма 18",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "18",
+    "name": "Демонстрационная форма 19",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "19",
+    "name": "Демонстрационная форма 20",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "20",
+    "name": "Демонстрационная форма 21",
+    "base": "Склад: выдача",
+    "formats": [
+      "pdf",
+      "docx",
+      "xlsx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "21",
+    "name": "Демонстрационная форма 22",
+    "base": "Склад: приёмка",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "implemented"
+  },
+  {
+    "code": "22",
+    "name": "Демонстрационная форма 23",
+    "base": "Возврат покупателя",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "23",
+    "name": "Демонстрационная форма 24",
+    "base": "Склад: выдача",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "24",
+    "name": "Демонстрационная форма 25",
+    "base": "Специальный набор данных",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "blocked_dataset"
+  },
+  {
+    "code": "25",
+    "name": "Демонстрационная форма 26",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "26",
+    "name": "Демонстрационная форма 27",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "27",
+    "name": "Демонстрационная форма 28",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "28",
+    "name": "Демонстрационная форма 29",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "29",
+    "name": "Демонстрационная форма 30",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "30",
+    "name": "Демонстрационная форма 31",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "31",
+    "name": "Демонстрационная форма 32",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "32",
+    "name": "Демонстрационная форма 33",
+    "base": "Склад: выдача",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "33",
+    "name": "Демонстрационная форма 34",
+    "base": "Специальный набор данных",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "blocked_dataset"
+  },
+  {
+    "code": "34",
+    "name": "Демонстрационная форма 35",
+    "base": "Склад: приёмка",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "35",
+    "name": "Демонстрационная форма 36",
+    "base": "Возврат поставщику",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "36",
+    "name": "Демонстрационная форма 37",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "37",
+    "name": "Демонстрационная форма 38",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "38",
+    "name": "Демонстрационная форма 39",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "39",
+    "name": "Демонстрационная форма 40",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "40",
+    "name": "Демонстрационная форма 41",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "41",
+    "name": "Демонстрационная форма 42",
+    "base": "Заказ",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "42",
+    "name": "Демонстрационная форма 43",
+    "base": "Отчёт: cart",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "43",
+    "name": "Демонстрационная форма 44",
+    "base": "Отчёт: cash-flow",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "44",
+    "name": "Демонстрационная форма 45",
+    "base": "Отчёт: customer-cash-flow",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "45",
+    "name": "Демонстрационная форма 46",
+    "base": "Отчёт: orders",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "46",
+    "name": "Демонстрационная форма 47",
+    "base": "Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "47",
+    "name": "Демонстрационная форма 48",
+    "base": "Отчёт: orders",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "48",
+    "name": "Демонстрационная форма 49",
+    "base": "Отчёт: payments",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "49",
+    "name": "Демонстрационная форма 50",
+    "base": "Отчёт: archived-lines",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "50",
+    "name": "Демонстрационная форма 51",
+    "base": "Отчёт: order-lines",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "51",
+    "name": "Демонстрационная форма 52",
+    "base": "Склад: выдача",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "52",
+    "name": "Демонстрационная форма 53",
+    "base": "Заказ/Склад/Оплата",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "requires_legal_review"
+  },
+  {
+    "code": "53",
+    "name": "Демонстрационная форма 54",
+    "base": "Отчёт: customers",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "54",
+    "name": "Демонстрационная форма 55",
+    "base": "Отчёт: cart",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "not_started"
+  },
+  {
+    "code": "55",
+    "name": "Демонстрационная форма 56",
+    "base": "Отчёт: sales",
+    "formats": [
+      "pdf",
+      "docx"
+    ],
+    "status": "implemented"
+  }
+]

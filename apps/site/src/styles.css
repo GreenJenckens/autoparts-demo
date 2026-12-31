@@ -1,0 +1,15 @@
+/*
+ * Стили публичного сайта «AutoParts Demo» — «Сигнальный лист» v2.
+ * Точка входа только собирает слои в порядке каскада. Страничные модули
+ * лежат в ./styles и не переопределяют общие примитивы из base.css.
+ */
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/shell.css';
+@import './styles/landing.css';
+@import './styles/catalog.css';
+@import './styles/commerce.css';
+@import './styles/account.css';
+@import './styles/legal.css';
+@import './styles/ai.css';
+@import './styles/search.css';
